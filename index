@@ -1,0 +1,10 @@
+<html>    
+  <h1 style="color: #39E444;text-align:center"> Парк аттракционов "Поехали!"</h1>
+  <h2 style="color: #FF7400;text-align:center"> Наши аттракционы: </h2>
+  <p style="color: #BEF9FF; font-size:30px;background-color:#200772;text-align:center" >Колесо обозрения </p>
+  <img src="assets/колесо.png" alt="Колесо обозрения" width="200px" height="200px">
+  <p style="font-size:30px;background-color:#FF8484	;text-align:center">Американские горки</p>
+  <img src="assets/горки.png"  alt="Американские горки" width="200px" height="200px">
+  <p style="color:#FF84C9;font-size:30px;background-color:yellow;text-align:center">Корабль</p>
+  <img src="assets/корабль.png" alt="Корабль" width="200px" height="200px">
+</html>  
